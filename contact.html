@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - LUCS IT CONSULT</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="about.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Jersey+15&display=swap" rel="stylesheet">	
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Jersey+15&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet" type="text/css">
+  <link rel="shortcut icon" href="images/carousel1.jpg" type="image/x-icon">
+</head>
+<body>
+<!-- Container for search bar and social media links -->
+<div class="social-search-bar">
+    <!-- Search bar -->
+    <form action="search_results.php" method="get">
+        <input type="text" name="search" placeholder="Search...">
+        <input type="submit" value="Search">
+    </form>
+    
+    <!-- Social media links -->
+    <div class="social-media">
+        <div class="social-icons">
+            <a href="https://facebook.com/yourprofile" target="_blank"><img src="images/fb.png" alt="Facebook"></a>
+            <a href="https://twitter.com/yourprofile" target="_blank"><img src="images/twitter.png" alt="Twitter"></a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="images/in.png" alt="LinkedIn"></a>
+            <a href="https://instagram.com/yourprofile" target="_blank"><img src="images/insta.png" alt="Instagram"></a>
+        </div>
+    </div>
+</div>
+
+<!-- Navbar -->
+<div id="navbar">
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+    </nav>
+</div>
+
+<!-- Hero Section -->
+<section id="hero" style="background-image: url('images/project-4.jpg');">
+    <div class="hero-content">
+        <h1>Contact Us</h1>
+        <p>We'd love to hear from you! Get in touch with us today.</p>
+    </div>
+</section>
+
+<!-- Contact Us Section -->
+<section id="contact-us">
+    <h4>Get in Touch</h4>
+    <p>We'd love to hear from you! Whether you have a question, need support, or want to discuss how we can help your business, feel free to reach out to us.</p>
+    <p><strong>Phone:</strong> +123-456-7890 <br>
+       <strong>Email:</strong> info@lucsitconsult.com <br>
+       <strong>Address:</strong> LUCS IT CONSULT, 123 Innovation Drive, Lagos, Nigeria</p>
+</section>
+
+<!-- Contact Form Section -->
+<section id="contact-form">
+    <h4>Contact Form</h4>
+    <form action="contact_form.php" method="post">
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" placeholder="Your Name" required>
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="Your Email" required>
+        <label for="message">Message</label>
+        <textarea name="message" id="message" placeholder="Your Message" required></textarea>
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+<!-- Map Section -->
+<section id="map">
+    <h4>Our Location</h4>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.019284507317!2d144.9630579153167!3d-37.81410797975171!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642af0f11fd81%3A0xf577d7f0b8f0b8f0!2s123%20Innovation%20Drive%2C%20Lagos%2C%20Nigeria!5e0!3m2!1sen!2sng!4v1612345678901!5m2!1sen!2sng" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+</section>
+
+<!-- Footer -->
+<div id="footer">
+    <p><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="about.html">About</a> | <a href="contact.html">Contact Us</a></p>
+    &copy; 2025 LUCS IT CONSULT, 123 Innovation Drive, Ikoyi, Lagos, Nigeria.<br>
+
+    <div class="social-icons">
+        <a href="https://facebook.com/yourprofile" target="_blank"><img src="images/fb.png" alt="Facebook"></a>
+        <a href="https://twitter.com/yourprofile" target="_blank"><img src="images/twitter.png" alt="Twitter"></a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank"><img src="images/in.png" alt="LinkedIn"></a>
+        <a href="https://instagram.com/yourprofile" target="_blank"><img src="images/insta.png" alt="Instagram"></a>
+    </div>
+</div>
+
+<!-- Font Awesome for social media icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="contact.js"></script>
+</body>
+</html>
